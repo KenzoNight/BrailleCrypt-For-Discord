@@ -24,8 +24,8 @@ An automatic end-to-end encryption tool for Discord desktop chat. Encrypts your 
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/discord-e2e-encryption.git
-   cd discord-e2e-encryption
+   git clone https://github.com/KenzoNight/BrailleCrypt-For-Discord.git
+   cd BrailleCrypt-For-Discord
    ```
 
 2. Install dependencies:
