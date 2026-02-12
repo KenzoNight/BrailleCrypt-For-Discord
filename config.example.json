@@ -1,0 +1,11 @@
+{
+    "debugPort": 0,
+    "encryptionKey": "",
+    "pbkdf2Iterations": 600000,
+    "typingDelayMs": {
+        "min": 30,
+        "max": 90
+    },
+    "messagePrefix": "⠓⠑",
+    "notes": "Rename this file to config.json and fill in your values if desired. debugPort 0 means random."
+}

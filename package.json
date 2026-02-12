@@ -1,0 +1,19 @@
+{
+    "name": "braille-crypt-for-discord",
+    "version": "1.0.0",
+    "description": "Automatic E2E encryption for Discord desktop using Braille encoding",
+    "main": "main.js",
+    "scripts": {
+        "start": "node main.js"
+    },
+    "dependencies": {
+        "ws": "^8.16.0"
+    },
+    "keywords": [
+        "discord",
+        "encryption",
+        "e2e",
+        "cdp"
+    ],
+    "license": "MIT"
+}
