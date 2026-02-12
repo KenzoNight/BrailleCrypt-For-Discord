@@ -1,5 +1,5 @@
 /**
- * Discord E2E Encryption — Main Entry Point
+ * BrailleCrypt for Discord — Main Entry Point
  * 
  * Orchestrates: Launch Discord → Connect CDP → Inject Encryption Script
  * 
@@ -54,7 +54,7 @@ function parseArgs() {
 function printHelp() {
     console.log(`
 ╔══════════════════════════════════════════════════════════════╗
-║        Discord E2E Encryption Sidecar                       ║
+║        🔐 BrailleCrypt for Discord                         ║
 ╚══════════════════════════════════════════════════════════════╝
 
 Usage: node main.js [options]

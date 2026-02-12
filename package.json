@@ -15,5 +15,6 @@
         "e2e",
         "cdp"
     ],
+    "author": "KenzoNight",
     "license": "MIT"
 }

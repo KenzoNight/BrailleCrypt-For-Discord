@@ -441,7 +441,7 @@ function buildInjectionScript(passphrase, prefix = '⠓⠑', pbkdf2Iterations = 
     // ═══════════════════════════════════════════════════════════════
 
     function init() {
-        console.log('[E2E] 🔐 Discord E2E Encryption initializing...');
+        console.log('[E2E] 🔐 BrailleCrypt initializing...');
         injectStyles();
 
         // Initial attachment (may fail if page isn't ready yet)
@@ -451,7 +451,7 @@ function buildInjectionScript(passphrase, prefix = '⠓⠑', pbkdf2Iterations = 
         // Start the watchdog for resilience
         startWatchdog();
 
-        console.log('[E2E] 🔐 Discord E2E Encryption ACTIVE');
+        console.log('[E2E] 🔐 BrailleCrypt ACTIVE');
         console.log('[E2E] Using passphrase: ' + PASSPHRASE.substring(0, 3) + '***');
     }
 

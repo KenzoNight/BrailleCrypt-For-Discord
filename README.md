@@ -96,6 +96,11 @@ You can configure the tool via `config.json` or CLI arguments.
 
 Pull requests are welcome! Please ensure any changes do not compromise the security or stability of the encryption.
 
-## 📄 License
+## � Contact
+
+- **Discord:** `kenzonight.`
+- **GitHub:** [KenzoNight](https://github.com/KenzoNight)
+
+## �📄 License
 
 MIT License. See [LICENSE](LICENSE) for details.
